@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "assets": [
+    {
+      "id": "open_anatomy_male_glb",
+      "filename": "frontend/public/models/anatomy-male.glb",
+      "format": "glb",
+      "compression": "EXT_meshopt_compression",
+      "coordinate_system": "Y-up meters (feet ~ 0.0m, crown ~ 1.72m)",
+      "mesh_count": 128,
+      "source_project": "open-anatomy-3d (v0.1.0)",
+      "upstream_sources": [
+        {
+          "name": "BodyParts3D 4.0",
+          "organization": "Database Center for Life Science (DBCLS)",
+          "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "validation_status": "verified"
+    },
+    {
+      "id": "open_anatomy_female_glb",
+      "filename": "frontend/public/models/anatomy-female.glb",
+      "format": "glb",
+      "compression": "EXT_meshopt_compression",
+      "coordinate_system": "Y-up meters (feet ~ 0.0m, crown ~ 1.63m)",
+      "mesh_count": 135,
+      "source_project": "open-anatomy-3d (v0.1.0)",
+      "upstream_sources": [
+        {
+          "name": "BodyParts3D 4.0",
+          "organization": "Database Center for Life Science (DBCLS)",
+          "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "Human Reference Atlas — 3D Reference Organ Set, united female v1.10",
+          "organization": "HuBMAP / Indiana University",
+          "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/",
+          "license": "CC BY 4.0"
+        },
+        {
+          "name": "MakeHuman hm08 base mesh",
+          "organization": "MakeHuman Community",
+          "url": "https://github.com/makehumancommunity/makehuman",
+          "license": "CC0 1.0"
+        }
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "validation_status": "verified"
+    }
+  ]
+}

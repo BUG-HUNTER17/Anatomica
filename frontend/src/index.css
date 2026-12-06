@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #090b0e;
+    color: #e6edf6;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #252d3b #10141a;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #10141a;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: #2b3546;
+    border-radius: 3px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: #3d4b63;
+  }
+}
